@@ -5,11 +5,11 @@ docutils<0.18
 make
 xonsh
 ablog
-werkzeug==0.16.1
+werkzeug==3.1.4
 sphinx
 invoke
 python-dateutil
 sphinx-automodapi
 nbsphinx==0.4.3
 ipython
-jinja2<3
+jinja2<4
